@@ -1,0 +1,1 @@
+The Smart Complaint Management System is a web-based application developed to streamline and digitize the complaint submission and resolution process within an organization. The system allows users to register, log in, submit complaints, and track their status in real time, while authorities can manage, assign, and resolve complaints efficiently.
